@@ -1,0 +1,189 @@
+{
+  "TRAINER": [
+    {
+      "trainer_id": 1,
+      "name": "Aarav Shah",
+      "specialization": "Strength & Conditioning",
+      "experience_years": 8,
+      "contact_info": "aarav@fittrackpro.com"
+    },
+    {
+      "trainer_id": 2,
+      "name": "Maya Singh",
+      "specialization": "Nutrition & Fat Loss",
+      "experience_years": 6,
+      "contact_info": "maya@fittrackpro.com"
+    },
+    {
+      "trainer_id": 3,
+      "name": "Riya Kapoor",
+      "specialization": "Yoga & Mobility",
+      "experience_years": 5,
+      "contact_info": "riya@fittrackpro.com"
+    }
+  ],
+  "USERS": [
+    {
+      "user_id": 1,
+      "name": "Demo User",
+      "email": "demo@example.com",
+      "password": "demo123",
+      "age": 24,
+      "gender": "Other",
+      "trainer_id": 1
+    },
+    {
+      "user_id": 2,
+      "name": "Siva",
+      "email": "sivap20062021@gmail.com",
+      "password": "12$20S26s",
+      "age": "19",
+      "gender": "Male",
+      "trainer_id": null
+    },
+    {
+      "user_id": 3,
+      "name": "Sample Member",
+      "email": "sample.user@fittrack.local",
+      "password": "SamplePass123!",
+      "age": 27,
+      "gender": "Female",
+      "trainer_id": 2
+    }
+  ],
+  "WORKOUT": [
+    {
+      "workout_id": 1,
+      "workout_date": "2026-02-04",
+      "workout_type": "leg",
+      "duration_minutes": "7",
+      "calories_burned": "2000",
+      "user_id": 2
+    },
+    {
+      "workout_id": 2,
+      "workout_date": "2026-04-28",
+      "workout_type": "back",
+      "duration_minutes": "2",
+      "calories_burned": "2000",
+      "user_id": 2
+    },
+    {
+      "workout_id": 3,
+      "user_id": 3,
+      "workout_date": "2026-05-01",
+      "workout_type": "Strength Training",
+      "duration_minutes": 55,
+      "calories_burned": 420
+    },
+    {
+      "workout_id": 4,
+      "user_id": 3,
+      "workout_date": "2026-05-02",
+      "workout_type": "Cycling",
+      "duration_minutes": 40,
+      "calories_burned": 315
+    },
+    {
+      "workout_id": 5,
+      "user_id": 3,
+      "workout_date": "2026-05-03",
+      "workout_type": "Yoga",
+      "duration_minutes": 35,
+      "calories_burned": 180
+    }
+  ],
+  "DIET_LOG": [
+    {
+      "diet_id": 1,
+      "date": "2026-04-28",
+      "meal_type": "veg",
+      "food_item": "sambar",
+      "calories": "200",
+      "user_id": 2
+    },
+    {
+      "diet_id": 2,
+      "user_id": 3,
+      "date": "2026-05-01",
+      "meal_type": "Breakfast",
+      "food_item": "Oats with banana and almonds",
+      "calories": 360
+    },
+    {
+      "diet_id": 3,
+      "user_id": 3,
+      "date": "2026-05-01",
+      "meal_type": "Lunch",
+      "food_item": "Grilled paneer bowl",
+      "calories": 540
+    },
+    {
+      "diet_id": 4,
+      "user_id": 3,
+      "date": "2026-05-02",
+      "meal_type": "Dinner",
+      "food_item": "Chapati, dal, and salad",
+      "calories": 490
+    }
+  ],
+  "GOAL": [
+    {
+      "goal_id": 1,
+      "user_id": 3,
+      "goal_type": "Weight Loss",
+      "target_value": 4,
+      "start_date": "2026-04-20",
+      "end_date": "2026-06-20",
+      "status": "Ongoing"
+    },
+    {
+      "goal_id": 2,
+      "user_id": 3,
+      "goal_type": "Workout Consistency",
+      "target_value": 12,
+      "start_date": "2026-05-01",
+      "end_date": "2026-05-31",
+      "status": "Ongoing"
+    }
+  ],
+  "BMI_RECORD": [
+    {
+      "bmi_id": 1,
+      "user_id": 3,
+      "date": "2026-04-25",
+      "height": 1.65,
+      "weight": 68,
+      "bmi_value": 24.98
+    },
+    {
+      "bmi_id": 2,
+      "user_id": 3,
+      "date": "2026-05-03",
+      "height": 1.65,
+      "weight": 66.8,
+      "bmi_value": 24.54
+    }
+  ],
+  "FEEDBACK": [
+    {
+      "feedback_id": 1,
+      "user_id": 3,
+      "trainer_id": 2,
+      "feedback_date": "2026-05-03",
+      "rating": 5,
+      "feedback_text": "Meal plan suggestions were practical and easy to follow."
+    }
+  ],
+  "MEDICAL_RECORD": [
+    {
+      "record_id": 1,
+      "user_id": 3,
+      "condition_name": "Vitamin D deficiency",
+      "diagnosis_date": "2026-03-12",
+      "doctor_name": "Dr. Meera Nair",
+      "treatment_details": "Daily supplement and 20 minutes of morning sunlight.",
+      "contact_info": "+91-90000-11111"
+    }
+  ]
+}
